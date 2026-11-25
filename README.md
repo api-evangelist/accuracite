@@ -72,11 +72,12 @@ AccuraCite verifies bibliographies and finds real citations, catching AI-halluci
 
 Everything profiled for AccuraCite is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/accuracite/](https://apis.io/providers/accuracite/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (4)
 
 - [AccuraCite API](https://apis.io/apis/accuracite/accuracite-api/) — Synchronous REST API for citation verification and claim-to-source lookup. Two operations, both POST and both keyed by an X-API-Key header: /api/v1/verify…
 - [AccuraCite Generate API](https://apis.io/apis/accuracite/accuracite-generate-api/) — The Generate API from AccuraCite — 1 operation(s) for generate.
 - [AccuraCite Verify API](https://apis.io/apis/accuracite/accuracite-verify-api/) — The Verify API from AccuraCite — 1 operation(s) for verify.
+- [AccuraCite Usage API](https://apis.io/apis/accuracite/accuracite-usage-api/) — The Usage API from AccuraCite — 1 operation(s) for usage.
 
 ### Published properties
 
@@ -92,7 +93,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Accuracite Agentic Access](https://apis.io/agentic-access/accuracite/accuracite-agentic-access/)
+- [AccuraCite Agentic Access](https://apis.io/agentic-access/accuracite/accuracite-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -121,21 +122,28 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Accuracite Authentication](https://apis.io/security/accuracite/accuracite-authentication/)
-- [Accuracite Domain Security](https://apis.io/security/accuracite/accuracite-domain-security/)
-- [Accuracite Vulnerability Disclosure](https://apis.io/security/accuracite/accuracite-vulnerability-disclosure/)
+- [AccuraCite Authentication](https://apis.io/security/accuracite/accuracite-authentication/)
+- [AccuraCite Domain Security](https://apis.io/security/accuracite/accuracite-domain-security/)
+- [AccuraCite Vulnerability Disclosure](https://apis.io/security/accuracite/accuracite-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Accuracite Plans Pricing](https://apis.io/plans/accuracite/accuracite-plans-pricing/)
+- [AccuraCite Plans Pricing](https://apis.io/plans/accuracite/accuracite-plans-pricing/)
+- [AccuraCite Price Estimates](https://apis.io/plans/accuracite/accuracite-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Accuracite Rate Limits](https://apis.io/rate-limits/accuracite/accuracite-rate-limits/)
+- [AccuraCite Rate Limits](https://apis.io/rate-limits/accuracite/accuracite-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [AccuraCite Finops](https://apis.io/finops/accuracite/accuracite-finops/)
 
 ## Where to find this API
 
@@ -154,18 +162,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 59.3** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 60.1** — strong · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 81.7 |
-| Contract quality | 67.3 |
+| Contract quality | 70.3 |
 | Contract governance | 35.6 |
-| Operational transparency | 36.8 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 44.6 |
-| Access clarity | 76.3 |
+| Access clarity | 78.7 |
 
-**Agent readiness 37.4** — agent-ready
+**Agent readiness 36.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -190,6 +198,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 30.4** — Education & Research
 
