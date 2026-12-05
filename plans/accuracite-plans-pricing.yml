@@ -1,0 +1,140 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://accuracite.com/pricing
+sources:
+- https://accuracite.com/pricing
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T141238
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: tiered-subscription
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+published: true
+note: 'Credit costs stated: Verify a citation 1 credit; Find a citation 4 credits. API access on all plans
+  drawing from monthly credit pool.'
+plan_count: 7
+currency: USD
+plans:
+- name: Free
+  price_text: $0
+  price: 0
+  currency: USD
+  period: month
+  unit: plan
+  included_quota: 50 credits / month; Up to 50 citations per scan; REST API Access
+- name: Pro
+  price_text: $9.99 /month
+  price: 9.99
+  currency: USD
+  period: month
+  unit: plan
+  included_quota: 1000 credits / month; Up to 200 citations per scan; PDF Document Parsing; REST API Access
+- name: Pro (yearly)
+  price_text: $79.99 /year
+  price: 79.99
+  currency: USD
+  period: year
+  unit: plan
+  included_quota: $6.67/month billed annually
+- name: Bulk Verification
+  price_text: $19.99 /month
+  price: 19.99
+  currency: USD
+  period: month
+  unit: plan
+  included_quota: '10,000 credits / month; Up to 500 citations per scan; Bulk Upload: Scan up to 30 PDFs
+    in One Job; REST API Access'
+- name: Bulk Verification (yearly)
+  price_text: $159.99 /year
+  price: 159.99
+  currency: USD
+  period: year
+  unit: plan
+  included_quota: $13.33/month billed annually
+- name: 7-Day Pro Pass
+  price_text: $4.99 one-time
+  price: 4.99
+  currency: USD
+  period: one-time
+  unit: pass
+  included_quota: 7 days of access; 350 credits for the week; Up to 150 citations per scan
+- name: 7-Day Bulk Pass
+  price_text: $9.99 one-time
+  price: 9.99
+  currency: USD
+  period: one-time
+  unit: pass
+  included_quota: 7 days of access; 3,000 credits for the week; Up to 300 citations per scan
+rate_limit_statements:
+- Up to 50 citations per scan
+- Up to 200 citations per scan
+- Up to 500 citations per scan
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - free
+  - subscription
+  units: []
+  plans:
+  - name: Free
+    access: other
+    model: free
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Pro
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Pro (yearly)
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - year
+  - name: Bulk Verification
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - month
+  - name: Bulk Verification (yearly)
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - year
+  - name: 7-Day Pro Pass
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
+  - name: 7-Day Bulk Pass
+    access: other
+    model: subscription
+    model_how: derived
+    units:
+    - other
+    periods:
+    - one-time
